@@ -5,7 +5,7 @@
 set -euo pipefail
 
 DOMAIN="${1:-website.danzz208proxyy.my.id}"
-ZIP="${2:-/root/DANZZ_208_PROXY.zip}"
+ZIP="${2:-/root/proxybot.zip}"
 APP_DIR=/opt/danzz208proxy
 APP_USER=danzzproxy
 WEB_PORT=3000
